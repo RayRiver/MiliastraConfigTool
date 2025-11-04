@@ -1,0 +1,314 @@
+{
+   "structId": "1077936130",
+   "type": "Struct",
+   "value": [
+      {
+         "param_type": "Dict",
+         "value": {
+            "type": "Dict",
+            "key_type": "Int32",
+            "value_type": "Struct",
+            "value": [
+               {
+                  "key": {
+                     "param_type": "Int32",
+                     "value": "1"
+                  },
+                  "value": {
+                     "param_type": "Struct",
+                     "value": {
+                        "structId": "1077936129",
+                        "type": "Struct",
+                        "value": [
+                           {
+                              "param_type": "Int32",
+                              "value": "1"
+                           },
+                           {
+                              "param_type": "Int32",
+                              "value": "0"
+                           },
+                           {
+                              "param_type": "Float",
+                              "value": "0.00"
+                           },
+                           {
+                              "param_type": "Bool",
+                              "value": "False"
+                           },
+                           {
+                              "param_type": "Vector3",
+                              "value": "0,0,0"
+                           },
+                           {
+                              "param_type": "Guid",
+                              "value": "0"
+                           },
+                           {
+                              "param_type": "ConfigReference",
+                              "value": "0"
+                           },
+                           {
+                              "param_type": "EntityReference",
+                              "value": "0"
+                           },
+                           {
+                              "param_type": "Army",
+                              "value": "0"
+                           },
+                           {
+                              "param_type": "Int32List",
+                              "value": [
+                                 "1",
+                                 "11"
+                              ]
+                           },
+                           {
+                              "param_type": "FloatList",
+                              "value": [
+                                 "1.00",
+                                 "11.00"
+                              ]
+                           },
+                           {
+                              "param_type": "BoolList",
+                              "value": [
+                                 "True",
+                                 "False"
+                              ]
+                           },
+                           {
+                              "param_type": "Vector3List",
+                              "value": [
+                                 "1,0,0",
+                                 "2,0,0"
+                              ]
+                           },
+                           {
+                              "param_type": "GuidList",
+                              "value": [
+                                 "1",
+                                 "2"
+                              ]
+                           },
+                           {
+                              "param_type": "ConfigReferenceList",
+                              "value": [
+                                 "1",
+                                 "2"
+                              ]
+                           },
+                           {
+                              "param_type": "EntityReferenceList",
+                              "value": [
+                                 "1",
+                                 "2"
+                              ]
+                           },
+                           {
+                              "param_type": "ArmyList",
+                              "value": [
+                                 "1",
+                                 "2"
+                              ]
+                           }
+                        ]
+                     }
+                  }
+               },
+               {
+                  "key": {
+                     "param_type": "Int32",
+                     "value": "2"
+                  },
+                  "value": {
+                     "param_type": "Struct",
+                     "value": {
+                        "structId": "1077936129",
+                        "type": "Struct",
+                        "value": [
+                           {
+                              "param_type": "Int32",
+                              "value": "2"
+                           },
+                           {
+                              "param_type": "Int32",
+                              "value": "0"
+                           },
+                           {
+                              "param_type": "Float",
+                              "value": "0.00"
+                           },
+                           {
+                              "param_type": "Bool",
+                              "value": "False"
+                           },
+                           {
+                              "param_type": "Vector3",
+                              "value": "0,0,0"
+                           },
+                           {
+                              "param_type": "Guid",
+                              "value": "0"
+                           },
+                           {
+                              "param_type": "ConfigReference",
+                              "value": "0"
+                           },
+                           {
+                              "param_type": "EntityReference",
+                              "value": "0"
+                           },
+                           {
+                              "param_type": "Army",
+                              "value": "0"
+                           },
+                           {
+                              "param_type": "Int32List",
+                              "value": []
+                           },
+                           {
+                              "param_type": "FloatList",
+                              "value": []
+                           },
+                           {
+                              "param_type": "BoolList",
+                              "value": []
+                           },
+                           {
+                              "param_type": "Vector3List",
+                              "value": []
+                           },
+                           {
+                              "param_type": "GuidList",
+                              "value": []
+                           },
+                           {
+                              "param_type": "ConfigReferenceList",
+                              "value": []
+                           },
+                           {
+                              "param_type": "EntityReferenceList",
+                              "value": []
+                           },
+                           {
+                              "param_type": "ArmyList",
+                              "value": []
+                           }
+                        ]
+                     }
+                  }
+               },
+               {
+                  "key": {
+                     "param_type": "Int32",
+                     "value": "3"
+                  },
+                  "value": {
+                     "param_type": "Struct",
+                     "value": {
+                        "structId": "1077936129",
+                        "type": "Struct",
+                        "value": [
+                           {
+                              "param_type": "Int32",
+                              "value": "3"
+                           },
+                           {
+                              "param_type": "Int32",
+                              "value": "1"
+                           },
+                           {
+                              "param_type": "Float",
+                              "value": "0.00"
+                           },
+                           {
+                              "param_type": "Bool",
+                              "value": "False"
+                           },
+                           {
+                              "param_type": "Vector3",
+                              "value": "0,0,0"
+                           },
+                           {
+                              "param_type": "Guid",
+                              "value": "0"
+                           },
+                           {
+                              "param_type": "ConfigReference",
+                              "value": "0"
+                           },
+                           {
+                              "param_type": "EntityReference",
+                              "value": "0"
+                           },
+                           {
+                              "param_type": "Army",
+                              "value": "0"
+                           },
+                           {
+                              "param_type": "Int32List",
+                              "value": [
+                                 "1",
+                                 "11"
+                              ]
+                           },
+                           {
+                              "param_type": "FloatList",
+                              "value": [
+                                 "1.00",
+                                 "11.00"
+                              ]
+                           },
+                           {
+                              "param_type": "BoolList",
+                              "value": [
+                                 "True",
+                                 "False"
+                              ]
+                           },
+                           {
+                              "param_type": "Vector3List",
+                              "value": [
+                                 "1,0,0",
+                                 "2,0,0"
+                              ]
+                           },
+                           {
+                              "param_type": "GuidList",
+                              "value": [
+                                 "1",
+                                 "2"
+                              ]
+                           },
+                           {
+                              "param_type": "ConfigReferenceList",
+                              "value": [
+                                 "1",
+                                 "2"
+                              ]
+                           },
+                           {
+                              "param_type": "EntityReferenceList",
+                              "value": [
+                                 "1",
+                                 "2"
+                              ]
+                           },
+                           {
+                              "param_type": "ArmyList",
+                              "value": [
+                                 "1",
+                                 "2"
+                              ]
+                           }
+                        ]
+                     }
+                  }
+               }
+            ],
+            "value_structId": "1077936129"
+         }
+      }
+   ]
+}

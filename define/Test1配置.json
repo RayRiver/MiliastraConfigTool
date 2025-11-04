@@ -1,0 +1,151 @@
+{ 
+   "type" : "Struct", 
+   "struct_ype" : "basic", 
+   "name" : "Test1配置", 
+   "value" : [ 
+      { 
+         "key" : "ID", 
+         "param_type" : "Int32", 
+         "value" : { 
+            "param_type" : "Int32", 
+            "value" : "0"
+         }
+      }, 
+      { 
+         "key" : "IntValue", 
+         "param_type" : "Int32", 
+         "value" : { 
+            "param_type" : "Int32", 
+            "value" : "0"
+         }
+      }, 
+      { 
+         "key" : "FloatValue", 
+         "param_type" : "Float", 
+         "value" : { 
+            "param_type" : "Float", 
+            "value" : "0.00"
+         }
+      }, 
+      { 
+         "key" : "BoolValue", 
+         "param_type" : "Bool", 
+         "value" : { 
+            "param_type" : "Bool", 
+            "value" : "False"
+         }
+      }, 
+      { 
+         "key" : "Vector3Value", 
+         "param_type" : "Vector3", 
+         "value" : { 
+            "param_type" : "Vector3", 
+            "value" : "0,0,0"
+         }
+      }, 
+      { 
+         "key" : "GuidValue", 
+         "param_type" : "Guid", 
+         "value" : { 
+            "param_type" : "Guid", 
+            "value" : "0"
+         }
+      }, 
+      { 
+         "key" : "ConfigIdValue", 
+         "param_type" : "ConfigReference", 
+         "value" : { 
+            "param_type" : "ConfigReference", 
+            "value" : "0"
+         }
+      }, 
+      { 
+         "key" : "PrefabIdValue", 
+         "param_type" : "EntityReference", 
+         "value" : { 
+            "param_type" : "EntityReference", 
+            "value" : "0"
+         }
+      }, 
+      { 
+         "key" : "TeamValue", 
+         "param_type" : "Army", 
+         "value" : { 
+            "param_type" : "Army", 
+            "value" : "0"
+         }
+      }, 
+      { 
+         "key" : "IntListValue", 
+         "param_type" : "Int32List", 
+         "value" : { 
+            "param_type" : "Int32List", 
+            "value" : [ 
+            ]
+         }
+      }, 
+      { 
+         "key" : "FloatListValue", 
+         "param_type" : "FloatList", 
+         "value" : { 
+            "param_type" : "FloatList", 
+            "value" : [ 
+            ]
+         }
+      }, 
+      { 
+         "key" : "BoolListValue", 
+         "param_type" : "BoolList", 
+         "value" : { 
+            "param_type" : "BoolList", 
+            "value" : [ 
+            ]
+         }
+      }, 
+      { 
+         "key" : "Vector3ListValue", 
+         "param_type" : "Vector3List", 
+         "value" : { 
+            "param_type" : "Vector3List", 
+            "value" : [ 
+            ]
+         }
+      }, 
+      { 
+         "key" : "GuidListValue", 
+         "param_type" : "GuidList", 
+         "value" : { 
+            "param_type" : "GuidList", 
+            "value" : [ 
+            ]
+         }
+      }, 
+      { 
+         "key" : "ConfigIdListValue", 
+         "param_type" : "ConfigReferenceList", 
+         "value" : { 
+            "param_type" : "ConfigReferenceList", 
+            "value" : [ 
+            ]
+         }
+      }, 
+      { 
+         "key" : "PrefabIdListValue", 
+         "param_type" : "EntityReferenceList", 
+         "value" : { 
+            "param_type" : "EntityReferenceList", 
+            "value" : [ 
+            ]
+         }
+      }, 
+      { 
+         "key" : "TeamListValue", 
+         "param_type" : "ArmyList", 
+         "value" : { 
+            "param_type" : "ArmyList", 
+            "value" : [ 
+            ]
+         }
+      }
+   ]
+}

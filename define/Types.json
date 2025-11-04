@@ -1,0 +1,82 @@
+[
+   {
+      "type" : "Int32",
+      "name" : "整数",
+      "isList" : false
+   },
+   {
+      "type" : "Float",
+      "name" : "浮点数",
+      "isList" : false
+   },
+   {
+      "type" : "Bool",
+      "name" : "布尔值",
+      "isList" : false
+   },
+   {
+      "type" : "Vector3",
+      "name" : "三维向量",
+      "isList" : false
+   },
+   {
+      "type" : "Guid",
+      "name" : "GUID",
+      "isList" : false
+   },
+   {
+      "type" : "ConfigReference",
+      "name" : "配置ID",
+      "isList" : false
+   },
+   {
+      "type" : "EntityReference",
+      "name" : "元件ID",
+      "isList" : false
+   },
+   {
+      "type" : "Army",
+      "name" : "阵营",
+      "isList" : false
+   },
+   {
+      "type" : "Int32List",
+      "name" : "整数列表",
+      "isList" : true
+   },
+   {
+      "type" : "FloatList",
+      "name" : "浮点数列表",
+      "isList" : true
+   },
+   {
+      "type" : "BoolList",
+      "name" : "布尔值列表",
+      "isList" : true
+   },
+   {
+      "type" : "Vector3List",
+      "name" : "三维向量列表",
+      "isList" : true
+   },
+   {
+      "type" : "GuidList",
+      "name" : "GUID列表",
+      "isList" : true
+   },
+   {
+      "type" : "ConfigReferenceList",
+      "name" : "配置ID列表",
+      "isList" : true
+   },
+   {
+      "type" : "EntityReferenceList",
+      "name" : "元件ID列表",
+      "isList" : true
+   },
+   {
+      "type" : "ArmyList",
+      "name" : "阵营列表",
+      "isList" : true
+   }
+]
